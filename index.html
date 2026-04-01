@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vie Arôme</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>🌿 Vie Arôme</h2>
+    <nav>
+        <a href="#">Accueil</a>
+        <a href="#">Produits</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="images/hero.jpg">
+    <div>
+        <img src="images/oil1.png">
+        <img src="images/oil2.png">
+        <img src="images/oil3.png">
+    </div>
+</section>
+
+<section class="products" id="products"></section>
+
+<section class="promo">
+    <h2>🔥 Promo -20%</h2>
+</section>
+
+<section class="info-bar">
+    <div>🚚 Livraison offerte dès 50€</div>
+    <div>🔒 Paiement sécurisé</div>
+</section>
+
+<div class="cart">
+    <h3>🛒 Panier</h3>
+    <ul id="cart-items"></ul>
+    <p>Total: <span id="total">0</span>€</p>
+    <button onclick="openPayment()">Payer</button>
+</div>
+
+<div class="payment-modal" id="paymentModal">
+    <div class="payment-box">
+        <h3>Paiement</h3>
+        <input placeholder="Nom">
+        <input placeholder="Carte bancaire">
+        <input placeholder="Expiration">
+        <input placeholder="CVV">
+        <button onclick="confirmPayment()">Valider</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Vie Arôme</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
